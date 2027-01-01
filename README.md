@@ -1,6 +1,6 @@
 # Muse Invite Code — EYY4JY | Muse 邀请码 EYY4JY
 
-Free Muse invite code: **EYY4JY** (3 uses left as of 2027-01-01, first come first served)
+Free Muse invite code: **EYY4JY** (2 uses left as of 2027-01-01, first come first served)
 
 Redeem within **48 hours of joining Muse** and both sides receive **1 billion (1B) Muse tokens**.
 
@@ -18,7 +18,7 @@ Disclosure: this is my own referral code, so I also receive 1B tokens when you r
 
 ---
 
-免费分享我的 Muse 邀请码：**EYY4JY**（2027-01-01 发布，还剩 3 次，先到先得）
+免费分享我的 Muse 邀请码：**EYY4JY**（2027-01-01 发布，还剩 2 次，先到先得）
 
 新用户加入 Muse 后 **48 小时内**兑换，双方各得 **10 亿 Token**。
 
