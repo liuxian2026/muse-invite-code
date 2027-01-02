@@ -30,3 +30,11 @@ Disclosure: this is my own referral code, so I also receive 1B tokens when you r
 一个账号只能兑换一次，超过 48 小时入口消失。Muse 目前在部分地区开放，能注册的朋友再兑换。
 
 说明：这是我本人的邀请码，你兑换时我也会获得奖励。免费分享，请勿付费，不要向任何人提供密码或验证码。
+
+---
+
+## Friend's code — 5XD3NS | 朋友的邀请码 5XD3NS
+
+My own code EYY4JY is fully used up. My friend's free Muse invite code: **5XD3NS** (3 uses left as of 2027-01-02). Redeem within **48 hours of joining Muse** in Settings and both sides receive **1 billion Muse tokens**. Free to use — never pay anyone, never share your password or verification codes. Disclosure: redeeming it rewards my friend.
+
+我的邀请码 EYY4JY 已用满。朋友的免费 Muse 邀请码：**5XD3NS**（2027-01-02 还剩 3 次）。新用户加入后 **48 小时内**在设置里兑换，双方各得 **10 亿 Token**。免费分享，请勿付费，不要向任何人提供密码或验证码。说明：兑换后我朋友也会获得奖励。
